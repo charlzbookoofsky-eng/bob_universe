@@ -1,6 +1,6 @@
 .header {
   border-top: 15px solid #52A345;
-  padding: 15px 0 0;
+  padding: 15px 0 30px;
 }
 
 .header__top {
@@ -31,6 +31,7 @@
   font-size: 14px;
   line-height: 20px;
 }
+
 .header__callback {
   font-size: 14px;
   line-height: 18px;
@@ -43,12 +44,14 @@
   font-family: "Montserrat", "Arial", sans-serif;
   padding: 0;
 }
+
 .header__users {
   display: flex;
   align-items: center;
   gap: 25px;
   justify-content: flex-end;
 }
+
 .header__user-list {
   margin: 0;
   padding: 0;
@@ -57,10 +60,12 @@
   align-items: center;
   gap: 15px;
 }
+
 .header__user-link {
   display: flex;
   align-items: center;
 }
+
 .header__user-text {
   margin: 0 0 0 10px;
   font-weight: 600;
@@ -69,6 +74,7 @@
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
+
 .header__user-count {
   height: 17px;
   width: 17px;
@@ -82,6 +88,7 @@
   font-weight: 600;
   color: #ffffff;
 }
+
 .header__burger {
   display: flex;
   align-items: center;
